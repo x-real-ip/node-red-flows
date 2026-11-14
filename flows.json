@@ -2017,7 +2017,7 @@
             "f506538e67cfed82"
         ],
         "x": 28,
-        "y": 1853,
+        "y": 1773,
         "w": 1684,
         "h": 1314
     },
@@ -3582,7 +3582,7 @@
             "04aa475bc955a915"
         ],
         "x": 14,
-        "y": 1699,
+        "y": 1639,
         "w": 562,
         "h": 122
     },
@@ -5793,7 +5793,7 @@
             "d72ea6fb7bddcfa1"
         ],
         "x": 54,
-        "y": 1879,
+        "y": 1799,
         "w": 1292,
         "h": 244.5
     },
@@ -6579,7 +6579,7 @@
             "757cebaecd0f8b23"
         ],
         "x": 54,
-        "y": 2139,
+        "y": 2059,
         "w": 1112,
         "h": 282
     },
@@ -7056,7 +7056,7 @@
             "0b1c07b6f15ada9b"
         ],
         "x": 54,
-        "y": 2439,
+        "y": 2359,
         "w": 1632,
         "h": 202
     },
@@ -7083,7 +7083,7 @@
             "74417dbba5ac7943"
         ],
         "x": 54,
-        "y": 2659,
+        "y": 2579,
         "w": 1072,
         "h": 122
     },
@@ -7108,7 +7108,7 @@
             "120f47429583e78d"
         ],
         "x": 54,
-        "y": 2799,
+        "y": 2719,
         "w": 532,
         "h": 162
     },
@@ -7567,7 +7567,7 @@
             "98c1215a2af19eba"
         ],
         "x": 54,
-        "y": 2979,
+        "y": 2899,
         "w": 752,
         "h": 162
     },
@@ -8068,7 +8068,7 @@
         "z": "bf279eb7eda19fd7",
         "g": "478d175d0abcb987",
         "x": 520,
-        "y": 2000,
+        "y": 1920,
         "wires": [
             [
                 "e7b2bb5d8bf44ab8"
@@ -8254,7 +8254,7 @@
         "z": "bf279eb7eda19fd7",
         "g": "7f9ef23a602772d9",
         "x": 1420,
-        "y": 2600,
+        "y": 2520,
         "wires": [
             [
                 "b45d3017dda90564"
@@ -28754,7 +28754,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 1250,
-        "y": 1960,
+        "y": 1880,
         "wires": [
             []
         ]
@@ -28792,7 +28792,7 @@
         "forType": "num",
         "forUnits": "minutes",
         "x": 860,
-        "y": 2020,
+        "y": 1940,
         "wires": [
             [
                 "d72ea6fb7bddcfa1"
@@ -28833,7 +28833,7 @@
         "forType": "num",
         "forUnits": "minutes",
         "x": 870,
-        "y": 1960,
+        "y": 1880,
         "wires": [
             [
                 "d72ea6fb7bddcfa1"
@@ -28866,7 +28866,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 440,
-        "y": 1960,
+        "y": 1880,
         "wires": [
             [
                 "e7b2bb5d8bf44ab8"
@@ -28882,7 +28882,7 @@
         "name": "turn on front door light on when it is dark outside, sleepmode is off and a person or guest is home",
         "info": "",
         "x": 410,
-        "y": 1920,
+        "y": 1840,
         "wires": []
     },
     {
@@ -28895,7 +28895,7 @@
             "c07ca02ed810efe8"
         ],
         "x": 325,
-        "y": 1980,
+        "y": 1900,
         "wires": [
             [
                 "44f6e9558f9c5074"
@@ -28909,7 +28909,7 @@
         "g": "478d175d0abcb987",
         "name": "",
         "x": 210,
-        "y": 2060,
+        "y": 1980,
         "wires": [
             [
                 "b811292b8f4a055a"
@@ -28958,7 +28958,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 650,
-        "y": 1960,
+        "y": 1880,
         "wires": [
             [
                 "29578d5983787104",
@@ -29005,7 +29005,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 1070,
-        "y": 1960,
+        "y": 1880,
         "wires": [
             [
                 "4a81d44956bf7abe"
@@ -29111,7 +29111,7 @@
         "outputLocation": "light_state",
         "outputResultsCount": 1,
         "x": 590,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             [
                 "f6cab9c55259ee58"
@@ -29139,7 +29139,7 @@
         "to": "",
         "reg": false,
         "x": 770,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             [
                 "6b77a3da8ad09a5b"
@@ -29160,7 +29160,7 @@
         "addname": "",
         "property": "light_state",
         "x": 930,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             [
                 "7e308533ace3b7a5"
@@ -29194,7 +29194,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 1070,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             []
         ]
@@ -29226,7 +29226,7 @@
         "domain": "light",
         "service": "turn_off",
         "x": 910,
-        "y": 2380,
+        "y": 2300,
         "wires": [
             []
         ]
@@ -29252,7 +29252,7 @@
         "to": "",
         "reg": false,
         "x": 460,
-        "y": 2320,
+        "y": 2240,
         "wires": [
             [
                 "55e4ed93aa47ec93"
@@ -29273,7 +29273,7 @@
         "addname": "",
         "property": "light_state",
         "x": 630,
-        "y": 2320,
+        "y": 2240,
         "wires": [
             [
                 "bdffffaf4b1099f3"
@@ -29304,7 +29304,7 @@
         "repair": false,
         "outputs": 2,
         "x": 750,
-        "y": 2320,
+        "y": 2240,
         "wires": [
             [
                 "9adaaa7a62ce557b"
@@ -29341,7 +29341,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 910,
-        "y": 2320,
+        "y": 2240,
         "wires": [
             []
         ]
@@ -29356,7 +29356,7 @@
             "5874beb71c3c9523"
         ],
         "x": 325,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             [
                 "757cebaecd0f8b23"
@@ -29374,7 +29374,7 @@
             "5a1c4daf23c47d8e"
         ],
         "x": 325,
-        "y": 2320,
+        "y": 2240,
         "wires": [
             [
                 "ef76f490bcd61610"
@@ -29389,7 +29389,7 @@
         "name": "store current light state in context then turn on all lights in alarm state",
         "info": "",
         "x": 320,
-        "y": 2180,
+        "y": 2100,
         "wires": []
     },
     {
@@ -29400,7 +29400,7 @@
         "name": "restore light state based on values in the context store",
         "info": "",
         "x": 280,
-        "y": 2280,
+        "y": 2200,
         "wires": []
     },
     {
@@ -29441,7 +29441,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 430,
-        "y": 2220,
+        "y": 2140,
         "wires": [
             [
                 "0bfac8b9012396e1"
@@ -29543,7 +29543,7 @@
         "name": "send a notification when the front door opens and home security is on",
         "info": "",
         "x": 290,
-        "y": 1740,
+        "y": 1680,
         "wires": []
     },
     {
@@ -29571,7 +29571,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 410,
-        "y": 1780,
+        "y": 1720,
         "wires": [
             [
                 "04aa475bc955a915"
@@ -29589,7 +29589,7 @@
             "578f9487e5b636d9"
         ],
         "x": 285,
-        "y": 1780,
+        "y": 1720,
         "wires": [
             [
                 "ec9ec176af0ee132"
@@ -29609,7 +29609,7 @@
             "f876d699b9050714"
         ],
         "x": 535,
-        "y": 1780,
+        "y": 1720,
         "wires": []
     },
     {
@@ -29757,7 +29757,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 880,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "3ef95b1cdb5a2913"
@@ -29791,7 +29791,7 @@
         "domain": "light",
         "service": "turn_off",
         "x": 1560,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             []
         ]
@@ -29829,7 +29829,7 @@
         "forType": "num",
         "forUnits": "minutes",
         "x": 450,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "a217db3768dae47b"
@@ -29870,7 +29870,7 @@
         "forType": "num",
         "forUnits": "minutes",
         "x": 660,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "cce74d3ef40e87b1"
@@ -29889,7 +29889,7 @@
         "payloadval": "0",
         "name": "",
         "x": 1080,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "0b1c07b6f15ada9b"
@@ -29905,7 +29905,7 @@
         "name": "turn on front yard light(s) for 5 minutes only when it is dark outside",
         "info": "",
         "x": 310,
-        "y": 2480,
+        "y": 2400,
         "wires": []
     },
     {
@@ -29916,7 +29916,7 @@
         "name": "turn front yard light(s) off when daylight is on",
         "info": "",
         "x": 250,
-        "y": 2560,
+        "y": 2480,
         "wires": []
     },
     {
@@ -29932,7 +29932,7 @@
             "e188c5d43cc22d55"
         ],
         "x": 325,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "9d3f7eb3988d338d"
@@ -29949,7 +29949,7 @@
             "31fda56ec62032b8"
         ],
         "x": 325,
-        "y": 2600,
+        "y": 2520,
         "wires": [
             [
                 "84b894521e1025fd"
@@ -29975,7 +29975,7 @@
         "allowrate": false,
         "outputs": 1,
         "x": 860,
-        "y": 2740,
+        "y": 2660,
         "wires": [
             [
                 "0953197f43a2eae3"
@@ -30009,7 +30009,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 690,
-        "y": 2740,
+        "y": 2660,
         "wires": [
             [
                 "e26af8b833a2f7c4"
@@ -30043,7 +30043,7 @@
         "domain": "light",
         "service": "turn_off",
         "x": 1030,
-        "y": 2740,
+        "y": 2660,
         "wires": [
             []
         ]
@@ -30085,7 +30085,7 @@
         "outputLocation": "payload",
         "outputResultsCount": 1,
         "x": 480,
-        "y": 2740,
+        "y": 2660,
         "wires": [
             [
                 "2c07de935ec0ae13"
@@ -30102,7 +30102,7 @@
             "af72e61dcd8c596c"
         ],
         "x": 325,
-        "y": 2740,
+        "y": 2660,
         "wires": [
             [
                 "5b3614f6404e4b5e"
@@ -30117,7 +30117,7 @@
         "name": "turn on a random light that was off and turn it randomly off",
         "info": "",
         "x": 290,
-        "y": 2700,
+        "y": 2620,
         "wires": []
     },
     {
@@ -30128,7 +30128,7 @@
         "name": "turn off lights when sleepmode turns on or the house is unoccupied",
         "info": "",
         "x": 320,
-        "y": 2840,
+        "y": 2760,
         "wires": []
     },
     {
@@ -30138,7 +30138,7 @@
         "g": "562fbfde97dcdc26",
         "name": "",
         "x": 210,
-        "y": 2880,
+        "y": 2800,
         "wires": [
             [
                 "427e7beaf1cf05cc"
@@ -30172,7 +30172,7 @@
         "domain": "light",
         "service": "turn_off",
         "x": 430,
-        "y": 2880,
+        "y": 2800,
         "wires": [
             []
         ]
@@ -30187,7 +30187,7 @@
             "e6b9ff42fde3ea4e"
         ],
         "x": 325,
-        "y": 2920,
+        "y": 2840,
         "wires": [
             [
                 "427e7beaf1cf05cc"
@@ -30305,7 +30305,7 @@
         "blockInputOverrides": true,
         "outputProperties": [],
         "x": 1300,
-        "y": 2520,
+        "y": 2440,
         "wires": [
             [
                 "b45d3017dda90564"
@@ -30345,7 +30345,7 @@
         "outputLocation": "light_state",
         "outputResultsCount": 1,
         "x": 430,
-        "y": 3100,
+        "y": 3020,
         "wires": [
             [
                 "4365ae12739fde52"
@@ -30366,7 +30366,7 @@
         "addname": "",
         "property": "light_state",
         "x": 570,
-        "y": 3100,
+        "y": 3020,
         "wires": [
             [
                 "7847b37bcfe7c46e"
@@ -30400,7 +30400,7 @@
         "domain": "light",
         "service": "turn_on",
         "x": 710,
-        "y": 3100,
+        "y": 3020,
         "wires": [
             []
         ]
@@ -30419,7 +30419,7 @@
             "37ba4c61b076e854"
         ],
         "x": 325,
-        "y": 3100,
+        "y": 3020,
         "wires": [
             [
                 "42c1afdb1bc6692b"
@@ -30434,7 +30434,7 @@
         "name": "turn on all light to 100% without restore",
         "info": "",
         "x": 230,
-        "y": 3020,
+        "y": 2940,
         "wires": []
     },
     {

@@ -3412,7 +3412,7 @@
             "8627798aa8717b48"
         ],
         "x": 14,
-        "y": 1559,
+        "y": 1499,
         "w": 572,
         "h": 122
     },
@@ -3441,43 +3441,6 @@
         "y": 3539,
         "w": 992,
         "h": 162
-    },
-    {
-        "id": "83efa2d173d9dca5",
-        "type": "group",
-        "z": "bf279eb7eda19fd7",
-        "style": {
-            "stroke": "#999999",
-            "stroke-opacity": "1",
-            "fill": "none",
-            "fill-opacity": "1",
-            "label": true,
-            "label-position": "nw",
-            "color": "#a4a4a4"
-        },
-        "nodes": [
-            "ef1caaf0e51df45f",
-            "9c072e7c1116b5c5",
-            "489f51dc5f080ea1",
-            "26c54bb35b060ee0",
-            "eb27a8504ea0ba20",
-            "e188c5d43cc22d55",
-            "4634d81b11ef6062",
-            "1799c27892bbca5d",
-            "7249bcd75342e971",
-            "b4150f82144bf578",
-            "24ac19024410b5e3",
-            "ec5aa51eb5b744ff",
-            "331d7f15435c92bb",
-            "56e9529fb3adf59e",
-            "0816b0e1b274f0f8",
-            "d2c54edb4271fcda",
-            "383d5bb86f113c33"
-        ],
-        "x": 14,
-        "y": 1279,
-        "w": 1442,
-        "h": 242
     },
     {
         "id": "f2d58bca393a76e9",
@@ -7840,6 +7803,38 @@
         "h": 122
     },
     {
+        "id": "83efa2d173d9dca5",
+        "type": "group",
+        "z": "bf279eb7eda19fd7",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "ef1caaf0e51df45f",
+            "9c072e7c1116b5c5",
+            "489f51dc5f080ea1",
+            "26c54bb35b060ee0",
+            "eb27a8504ea0ba20",
+            "e188c5d43cc22d55",
+            "4634d81b11ef6062",
+            "1799c27892bbca5d",
+            "7249bcd75342e971",
+            "b4150f82144bf578",
+            "24ac19024410b5e3",
+            "5f3a9c1d7b2e4a60"
+        ],
+        "x": 14,
+        "y": 1279,
+        "w": 1102,
+        "h": 202
+    },
+    {
         "id": "5cb88a741e06d0c9",
         "type": "junction",
         "z": "75537afd17de5117",
@@ -8347,33 +8342,6 @@
         "wires": [
             [
                 "382a831c1568641b"
-            ]
-        ]
-    },
-    {
-        "id": "0816b0e1b274f0f8",
-        "type": "junction",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "x": 840,
-        "y": 1360,
-        "wires": [
-            [
-                "ef1caaf0e51df45f",
-                "56e9529fb3adf59e"
-            ]
-        ]
-    },
-    {
-        "id": "d2c54edb4271fcda",
-        "type": "junction",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "x": 940,
-        "y": 1360,
-        "wires": [
-            [
-                "e188c5d43cc22d55"
             ]
         ]
     },
@@ -29488,7 +29456,7 @@
         "g": "3eb49f4a6a20fee1",
         "name": "",
         "x": 170,
-        "y": 1640,
+        "y": 1580,
         "wires": [
             [
                 "03d9f2010dcdc429"
@@ -29503,7 +29471,7 @@
         "name": "send a notification when the front door left open when nobody is home",
         "info": "",
         "x": 290,
-        "y": 1600,
+        "y": 1540,
         "wires": []
     },
     {
@@ -29544,7 +29512,7 @@
         "entity_location": "data",
         "override_data": "msg",
         "x": 410,
-        "y": 1640,
+        "y": 1580,
         "wires": [
             [
                 "8627798aa8717b48"
@@ -29564,228 +29532,7 @@
             "2fd301a7c368479b"
         ],
         "x": 545,
-        "y": 1640,
-        "wires": []
-    },
-    {
-        "id": "ef1caaf0e51df45f",
-        "type": "delay",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "",
-        "pauseType": "rate",
-        "timeout": "7",
-        "timeoutUnits": "seconds",
-        "rate": "1",
-        "nbRateUnits": "7",
-        "rateUnits": "second",
-        "randomFirst": "1",
-        "randomLast": "5",
-        "randomUnits": "seconds",
-        "drop": true,
-        "allowrate": false,
-        "outputs": 1,
-        "x": 1020,
-        "y": 1420,
-        "wires": [
-            [
-                "eb27a8504ea0ba20",
-                "489f51dc5f080ea1"
-            ]
-        ]
-    },
-    {
-        "id": "9c072e7c1116b5c5",
-        "type": "comment",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "doorbell button pushed send out notifications",
-        "info": "",
-        "x": 210,
-        "y": 1320,
-        "wires": []
-    },
-    {
-        "id": "489f51dc5f080ea1",
-        "type": "api-current-state",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "state doorbell chime is off",
-        "server": "4ba92433.2478cc",
-        "version": 3,
-        "outputs": 2,
-        "halt_if": "off",
-        "halt_if_type": "str",
-        "halt_if_compare": "is",
-        "entity_id": "switch.smart_doorbell_active",
-        "state_type": "str",
-        "blockInputOverrides": false,
-        "outputProperties": [],
-        "for": 0,
-        "forType": "num",
-        "forUnits": "minutes",
-        "x": 1250,
-        "y": 1480,
-        "wires": [
-            [
-                "7249bcd75342e971"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "26c54bb35b060ee0",
-        "type": "server-state-changed",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "state doorbell button on",
-        "server": "4ba92433.2478cc",
-        "version": 6,
-        "outputs": 2,
-        "exposeAsEntityConfig": "",
-        "entities": {
-            "entity": [
-                "binary_sensor.smart_doorbell_button"
-            ],
-            "substring": [],
-            "regex": []
-        },
-        "outputInitially": false,
-        "stateType": "str",
-        "ifState": "on",
-        "ifStateType": "str",
-        "ifStateOperator": "is",
-        "outputOnlyOnStateChange": true,
-        "for": "",
-        "forType": "num",
-        "forUnits": "minutes",
-        "ignorePrevStateNull": false,
-        "ignorePrevStateUnknown": false,
-        "ignorePrevStateUnavailable": false,
-        "ignoreCurrentStateUnknown": true,
-        "ignoreCurrentStateUnavailable": true,
-        "outputProperties": [
-            {
-                "property": "payload",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "entityState"
-            },
-            {
-                "property": "data",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "eventData"
-            },
-            {
-                "property": "topic",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "triggerId"
-            }
-        ],
-        "x": 140,
-        "y": 1360,
-        "wires": [
-            [
-                "0816b0e1b274f0f8"
-            ],
-            []
-        ]
-    },
-    {
-        "id": "eb27a8504ea0ba20",
-        "type": "ha-wait-until",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "wait until front door is open",
-        "server": "4ba92433.2478cc",
-        "version": 3,
-        "outputs": 2,
-        "entities": {
-            "entity": [
-                "binary_sensor.frontdoor"
-            ],
-            "substring": [],
-            "regex": []
-        },
-        "property": "state",
-        "comparator": "is",
-        "value": "on",
-        "valueType": "str",
-        "timeout": "60",
-        "timeoutType": "num",
-        "timeoutUnits": "seconds",
-        "checkCurrentState": true,
-        "blockInputOverrides": true,
-        "outputProperties": [],
-        "x": 1260,
-        "y": 1420,
-        "wires": [
-            [
-                "4634d81b11ef6062"
-            ],
-            [
-                "1799c27892bbca5d"
-            ]
-        ]
-    },
-    {
-        "id": "e188c5d43cc22d55",
-        "type": "link out",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "doorbell button pushed",
-        "mode": "link",
-        "links": [
-            "06494fdc0a5d9892",
-            "332b4739e9d3ed0c",
-            "b75a06591bd2314d"
-        ],
-        "x": 1085,
-        "y": 1360,
-        "wires": []
-    },
-    {
-        "id": "4634d81b11ef6062",
-        "type": "link out",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "doorbell button pushed and frontdoor opens",
-        "mode": "link",
-        "links": [
-            "a3e9edcbf9adf53d"
-        ],
-        "x": 1415,
-        "y": 1400,
-        "wires": []
-    },
-    {
-        "id": "1799c27892bbca5d",
-        "type": "link out",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "doorbell button pushed and frontdoor not openend",
-        "mode": "link",
-        "links": [
-            "50393fa7869f7eda"
-        ],
-        "x": 1415,
-        "y": 1440,
-        "wires": []
-    },
-    {
-        "id": "7249bcd75342e971",
-        "type": "link out",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "doorbell button pushed chime off",
-        "mode": "link",
-        "links": [
-            "033c18722c2af912"
-        ],
-        "x": 1415,
-        "y": 1480,
+        "y": 1580,
         "wires": []
     },
     {
@@ -30532,166 +30279,6 @@
         "wires": []
     },
     {
-        "id": "24ac19024410b5e3",
-        "type": "link in",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "trigger person is detected on camera",
-        "links": [
-            "df677727bba187cf"
-        ],
-        "x": 65,
-        "y": 1440,
-        "wires": [
-            [
-                "b4150f82144bf578"
-            ]
-        ]
-    },
-    {
-        "id": "ec5aa51eb5b744ff",
-        "type": "ha-wait-until",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "wait until doorbell button pushed",
-        "server": "4ba92433.2478cc",
-        "version": 3,
-        "outputs": 2,
-        "entities": {
-            "entity": [
-                "binary_sensor.smart_doorbell_button"
-            ],
-            "substring": [],
-            "regex": []
-        },
-        "property": "state",
-        "comparator": "is",
-        "value": "on",
-        "valueType": "str",
-        "timeout": "2",
-        "timeoutType": "num",
-        "timeoutUnits": "minutes",
-        "checkCurrentState": true,
-        "blockInputOverrides": true,
-        "outputProperties": [],
-        "x": 650,
-        "y": 1440,
-        "wires": [
-            [
-                "ef1caaf0e51df45f",
-                "d2c54edb4271fcda"
-            ],
-            [
-                "383d5bb86f113c33"
-            ]
-        ]
-    },
-    {
-        "id": "b4150f82144bf578",
-        "type": "function",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "snapshot url",
-        "func": "msg.snapshotUrl = \"https://home-assistant.stamx.nl/api/frigate/notifications/\" + msg.payload.after.id + \"/thumbnail.jpg?format=android\";\nreturn msg;",
-        "outputs": 1,
-        "timeout": 0,
-        "noerr": 0,
-        "initialize": "",
-        "finalize": "",
-        "libs": [],
-        "x": 170,
-        "y": 1440,
-        "wires": [
-            [
-                "331d7f15435c92bb"
-            ]
-        ]
-    },
-    {
-        "id": "331d7f15435c92bb",
-        "type": "change",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "set doorbell_snapshot to true",
-        "rules": [
-            {
-                "t": "set",
-                "p": "doorbell_snapshot",
-                "pt": "flow",
-                "to": "true",
-                "tot": "bool"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 380,
-        "y": 1440,
-        "wires": [
-            [
-                "ec5aa51eb5b744ff"
-            ]
-        ]
-    },
-    {
-        "id": "56e9529fb3adf59e",
-        "type": "switch",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "",
-        "property": "doorbell_snapshot",
-        "propertyType": "flow",
-        "rules": [
-            {
-                "t": "false"
-            },
-            {
-                "t": "null"
-            }
-        ],
-        "checkall": "true",
-        "repair": false,
-        "outputs": 2,
-        "x": 990,
-        "y": 1320,
-        "wires": [
-            [
-                "e188c5d43cc22d55"
-            ],
-            [
-                "e188c5d43cc22d55"
-            ]
-        ]
-    },
-    {
-        "id": "383d5bb86f113c33",
-        "type": "change",
-        "z": "bf279eb7eda19fd7",
-        "g": "83efa2d173d9dca5",
-        "name": "set doorbell_snapshot to false",
-        "rules": [
-            {
-                "t": "set",
-                "p": "doorbell_snapshot",
-                "pt": "flow",
-                "to": "false",
-                "tot": "bool"
-            }
-        ],
-        "action": "",
-        "property": "",
-        "from": "",
-        "to": "",
-        "reg": false,
-        "x": 970,
-        "y": 1480,
-        "wires": [
-            []
-        ]
-    },
-    {
         "id": "0b1c07b6f15ada9b",
         "type": "ha-wait-until",
         "z": "bf279eb7eda19fd7",
@@ -30848,6 +30435,285 @@
         "info": "",
         "x": 230,
         "y": 3020,
+        "wires": []
+    },
+    {
+        "id": "9c072e7c1116b5c5",
+        "type": "comment",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "doorbell button pushed send out notifications",
+        "info": "",
+        "x": 210,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "26c54bb35b060ee0",
+        "type": "server-state-changed",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "state doorbell button on",
+        "server": "4ba92433.2478cc",
+        "version": 6,
+        "outputs": 2,
+        "exposeAsEntityConfig": "",
+        "entities": {
+            "entity": [
+                "binary_sensor.smart_doorbell_button"
+            ],
+            "substring": [],
+            "regex": []
+        },
+        "outputInitially": false,
+        "stateType": "str",
+        "ifState": "on",
+        "ifStateType": "str",
+        "ifStateOperator": "is",
+        "outputOnlyOnStateChange": true,
+        "for": "",
+        "forType": "num",
+        "forUnits": "minutes",
+        "ignorePrevStateNull": false,
+        "ignorePrevStateUnknown": false,
+        "ignorePrevStateUnavailable": false,
+        "ignoreCurrentStateUnknown": true,
+        "ignoreCurrentStateUnavailable": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 140,
+        "y": 1360,
+        "wires": [
+            [
+                "5f3a9c1d7b2e4a60"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "5f3a9c1d7b2e4a60",
+        "type": "function",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "attach person event",
+        "func": "// Attach the most recent Frigate person event if it is recent enough\nconst MAX_AGE_MS = 2 * 60 * 1000;\nconst lastEvent = flow.get(\"lastPersonEvent\");\n\nif (lastEvent && Date.now() - lastEvent.receivedAt <= MAX_AGE_MS) {\n    msg.payload = lastEvent.payload;\n    msg.snapshotUrl = lastEvent.snapshotUrl;\n    msg.hasSnapshot = true;\n    node.status({ fill: \"green\", shape: \"dot\", text: \"With snapshot \" + new Date().toLocaleTimeString() });\n} else {\n    msg.hasSnapshot = false;\n    delete msg.snapshotUrl;\n    node.status({ fill: \"grey\", shape: \"ring\", text: \"No snapshot \" + new Date().toLocaleTimeString() });\n}\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 440,
+        "y": 1360,
+        "wires": [
+            [
+                "e188c5d43cc22d55",
+                "ef1caaf0e51df45f"
+            ]
+        ]
+    },
+    {
+        "id": "24ac19024410b5e3",
+        "type": "link in",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "trigger person is detected on camera",
+        "links": [
+            "df677727bba187cf"
+        ],
+        "x": 55,
+        "y": 1440,
+        "wires": [
+            [
+                "b4150f82144bf578"
+            ]
+        ]
+    },
+    {
+        "id": "b4150f82144bf578",
+        "type": "function",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "store person event",
+        "func": "// Store the latest Frigate person event so a doorbell press can pick it up\nconst after = msg.payload?.after;\nif (!after?.id) {\n    node.status({ fill: \"yellow\", shape: \"ring\", text: \"Ignored: no event id\" });\n    return null;\n}\n\nflow.set(\"lastPersonEvent\", {\n    payload: msg.payload,\n    snapshotUrl: \"https://home-assistant.stamx.nl/api/frigate/notifications/\" + after.id + \"/thumbnail.jpg?format=android\",\n    receivedAt: Date.now()\n});\n\nnode.status({ fill: \"blue\", shape: \"dot\", text: \"Stored \" + after.camera + \" at \" + new Date().toLocaleTimeString() });\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 190,
+        "y": 1440,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "e188c5d43cc22d55",
+        "type": "link out",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "doorbell button pushed",
+        "mode": "link",
+        "links": [
+            "06494fdc0a5d9892",
+            "332b4739e9d3ed0c",
+            "b75a06591bd2314d"
+        ],
+        "x": 595,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "ef1caaf0e51df45f",
+        "type": "delay",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "",
+        "pauseType": "rate",
+        "timeout": "7",
+        "timeoutUnits": "seconds",
+        "rate": "1",
+        "nbRateUnits": "7",
+        "rateUnits": "second",
+        "randomFirst": "1",
+        "randomLast": "5",
+        "randomUnits": "seconds",
+        "drop": true,
+        "allowrate": false,
+        "outputs": 1,
+        "x": 660,
+        "y": 1380,
+        "wires": [
+            [
+                "eb27a8504ea0ba20",
+                "489f51dc5f080ea1"
+            ]
+        ]
+    },
+    {
+        "id": "eb27a8504ea0ba20",
+        "type": "ha-wait-until",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "wait until front door is open",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 2,
+        "entities": {
+            "entity": [
+                "binary_sensor.frontdoor"
+            ],
+            "substring": [],
+            "regex": []
+        },
+        "property": "state",
+        "comparator": "is",
+        "value": "on",
+        "valueType": "str",
+        "timeout": "60",
+        "timeoutType": "num",
+        "timeoutUnits": "seconds",
+        "checkCurrentState": true,
+        "blockInputOverrides": true,
+        "outputProperties": [],
+        "x": 920,
+        "y": 1340,
+        "wires": [
+            [
+                "4634d81b11ef6062"
+            ],
+            [
+                "1799c27892bbca5d"
+            ]
+        ]
+    },
+    {
+        "id": "489f51dc5f080ea1",
+        "type": "api-current-state",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "state doorbell chime is off",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "off",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "switch.smart_doorbell_active",
+        "state_type": "str",
+        "blockInputOverrides": false,
+        "outputProperties": [],
+        "for": 0,
+        "forType": "num",
+        "forUnits": "minutes",
+        "x": 910,
+        "y": 1420,
+        "wires": [
+            [
+                "7249bcd75342e971"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "4634d81b11ef6062",
+        "type": "link out",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "doorbell button pushed and frontdoor opens",
+        "mode": "link",
+        "links": [
+            "a3e9edcbf9adf53d"
+        ],
+        "x": 1075,
+        "y": 1320,
+        "wires": []
+    },
+    {
+        "id": "1799c27892bbca5d",
+        "type": "link out",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "doorbell button pushed and frontdoor not openend",
+        "mode": "link",
+        "links": [
+            "50393fa7869f7eda"
+        ],
+        "x": 1075,
+        "y": 1360,
+        "wires": []
+    },
+    {
+        "id": "7249bcd75342e971",
+        "type": "link out",
+        "z": "bf279eb7eda19fd7",
+        "g": "83efa2d173d9dca5",
+        "name": "doorbell button pushed chime off",
+        "mode": "link",
+        "links": [
+            "033c18722c2af912"
+        ],
+        "x": 1075,
+        "y": 1420,
         "wires": []
     },
     {
