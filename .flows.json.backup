@@ -357,6 +357,14 @@
         "env": []
     },
     {
+        "id": "50e8ba1a9f78176c",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
         "id": "9ea6eabfb34d96e0",
         "type": "subflow",
         "name": "trigger_global_house-unoccupied",
@@ -5458,6 +5466,67 @@
         "y": 999,
         "w": 1102,
         "h": 142
+    },
+    {
+        "id": "5c7e1a9b3d2f4e60",
+        "type": "group",
+        "z": "0f445844ad6a25a7",
+        "name": "Dynamic step goal (Coen)",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "5c7e1a9b3d2f4e61",
+            "5c7e1a9b3d2f4e62",
+            "5c7e1a9b3d2f4e63",
+            "5c7e1a9b3d2f4e64",
+            "5c7e1a9b3d2f4e65",
+            "5c7e1a9b3d2f4e66",
+            "5c7e1a9b3d2f4e67",
+            "5c7e1a9b3d2f4e68",
+            "5c7e1a9b3d2f4e69",
+            "5c7e1a9b3d2f4e6a",
+            "5c7e1a9b3d2f4e6b",
+            "5c7e1a9b3d2f4e6c",
+            "5c7e1a9b3d2f4e6d"
+        ],
+        "x": 14,
+        "y": 259,
+        "w": 1552,
+        "h": 322
+    },
+    {
+        "id": "6128436ed42c3edb",
+        "type": "group",
+        "z": "b8d98c82eb2488b9",
+        "style": {
+            "stroke": "#555555",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#f0f0f0"
+        },
+        "nodes": [
+            "bb134a11b363eca8",
+            "71db95700bc0f96c",
+            "58ea0d8256f5d679",
+            "7a8df6a9c1b23265",
+            "08a766a2e2921163",
+            "0146c8ace5a0d238",
+            "7fd28daab67c3085"
+        ],
+        "x": 14,
+        "y": 819,
+        "w": 1112,
+        "h": 122
     },
     {
         "id": "ef69ec82c772cad9",
@@ -47282,7 +47351,7 @@
         "name": "coen enter basicfit zone",
         "mode": "link",
         "links": [
-            "80e1e1a4c2c9d6da"
+            "5c7e1a9b3d2f4e64"
         ],
         "x": 575,
         "y": 200,
@@ -56090,7 +56159,8 @@
         "y": 1140,
         "wires": [
             [
-                "2df9af4efbf40432"
+                "2df9af4efbf40432",
+                "f7d425e4d163590c"
             ]
         ]
     },
@@ -56289,6 +56359,23 @@
                 "2e616ecff2e6b6bb"
             ]
         ]
+    },
+    {
+        "id": "f7d425e4d163590c",
+        "type": "debug",
+        "z": "edbbe41e31b072c6",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 960,
+        "y": 1040,
+        "wires": []
     },
     {
         "id": "3675d2d1160c6b61",
@@ -59152,6 +59239,168 @@
         ]
     },
     {
+        "id": "bb134a11b363eca8",
+        "type": "http request",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "",
+        "method": "GET",
+        "ret": "txt",
+        "paytoqs": "ignore",
+        "url": "http://open-family-finance.tools.svc.cluster.local:80/api/notifications/transfers",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": true,
+        "authType": "bearer",
+        "senderr": false,
+        "headers": [],
+        "x": 470,
+        "y": 900,
+        "wires": [
+            [
+                "71db95700bc0f96c"
+            ]
+        ]
+    },
+    {
+        "id": "71db95700bc0f96c",
+        "type": "json",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "",
+        "property": "payload",
+        "action": "",
+        "pretty": false,
+        "x": 610,
+        "y": 900,
+        "wires": [
+            [
+                "08a766a2e2921163"
+            ]
+        ]
+    },
+    {
+        "id": "58ea0d8256f5d679",
+        "type": "cronplus",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "20th of the month",
+        "outputField": "payload",
+        "timeZone": "",
+        "storeName": "",
+        "commandResponseMsgOutput": "output1",
+        "defaultLocation": "",
+        "defaultLocationType": "default",
+        "outputs": 1,
+        "options": [
+            {
+                "name": "schedule1",
+                "topic": "topic1",
+                "payloadType": "default",
+                "payload": "",
+                "expressionType": "cron",
+                "expression": "0 6 10 * *",
+                "location": "",
+                "offset": "0",
+                "solarType": "all",
+                "solarEvents": "sunrise,sunset"
+            }
+        ],
+        "x": 150,
+        "y": 900,
+        "wires": [
+            [
+                "0146c8ace5a0d238"
+            ]
+        ]
+    },
+    {
+        "id": "7a8df6a9c1b23265",
+        "type": "api-call-service",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "add todo item to coen & anne",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "todo.add_item",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "todo.coen_anne"
+        ],
+        "labelId": [],
+        "data": "payload",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "todo",
+        "service": "add_item",
+        "x": 980,
+        "y": 900,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "08a766a2e2921163",
+        "type": "function",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "todo description",
+        "func": "const data = msg.payload;\n\nmsg.payload = {\n    item: msg.payload.title,\n    due_date: msg.date,\n    description: data.summary\n        .replace(/•/g, '')\n        .replace(/→/g, '->')\n        .replace(/€/g, 'EUR')\n        .replace(/\\u00A0/g, ' ')\n        .trim()\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 760,
+        "y": 900,
+        "wires": [
+            [
+                "7a8df6a9c1b23265"
+            ]
+        ]
+    },
+    {
+        "id": "0146c8ace5a0d238",
+        "type": "function",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "due date",
+        "func": "// Parse serverTime and add 7 days\nconst dateObj = new Date(msg.payload.status.serverTime);\ndateObj.setDate(dateObj.getDate() + 10);\n\n// Return formatted date\nmsg.date = dateObj.toISOString().split(\"T\")[0];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 320,
+        "y": 900,
+        "wires": [
+            [
+                "bb134a11b363eca8"
+            ]
+        ]
+    },
+    {
+        "id": "7fd28daab67c3085",
+        "type": "comment",
+        "z": "b8d98c82eb2488b9",
+        "g": "6128436ed42c3edb",
+        "name": "create todo task when a change is needed from open family finance",
+        "info": "",
+        "x": 280,
+        "y": 860,
+        "wires": []
+    },
+    {
         "id": "56e8236b1fb323bc",
         "type": "template",
         "z": "75537afd17de5117",
@@ -60372,5 +60621,388 @@
         "x": 210,
         "y": 160,
         "wires": []
+    },
+    {
+        "id": "5c7e1a9b3d2f4e61",
+        "type": "comment",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "balance += actual - baseline; dynamic goal = baseline - balance (min 0)",
+        "info": "",
+        "x": 290,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "5c7e1a9b3d2f4e62",
+        "type": "inject",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "daily 23:59",
+        "props": [
+            {
+                "p": "mode",
+                "v": "daily",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "59 23 * * *",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "x": 130,
+        "y": 360,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e63"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e63",
+        "type": "api-current-state",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "phone coen daily steps",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 1,
+        "halt_if": "",
+        "halt_if_type": "num",
+        "halt_if_compare": "is",
+        "entity_id": "sensor.phone_coen_daily_steps",
+        "state_type": "num",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "actual_steps",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 320,
+        "y": 360,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e68"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e64",
+        "type": "link in",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "coen enter basicfit zone",
+        "links": [
+            "a3d3bc328f0927d8"
+        ],
+        "x": 285,
+        "y": 480,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e65"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e65",
+        "type": "change",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "mode: gym",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mode",
+                "pt": "msg",
+                "to": "gym",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 470,
+        "y": 480,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e68"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e6d",
+        "type": "comment",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "gym visit = one baseline day credited to the balance",
+        "info": "",
+        "x": 230,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "5c7e1a9b3d2f4e66",
+        "type": "server-state-changed",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "steps daily goal coen changed",
+        "server": "4ba92433.2478cc",
+        "version": 6,
+        "outputs": 1,
+        "exposeAsEntityConfig": "",
+        "entities": {
+            "entity": [
+                "input_number.steps_daily_goal_coen"
+            ],
+            "substring": [],
+            "regex": []
+        },
+        "outputInitially": false,
+        "stateType": "num",
+        "ifState": "",
+        "ifStateType": "str",
+        "ifStateOperator": "is",
+        "outputOnlyOnStateChange": true,
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "ignorePrevStateNull": false,
+        "ignorePrevStateUnknown": false,
+        "ignorePrevStateUnavailable": false,
+        "ignoreCurrentStateUnknown": true,
+        "ignoreCurrentStateUnavailable": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "eventData"
+            },
+            {
+                "property": "topic",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "triggerId"
+            }
+        ],
+        "x": 180,
+        "y": 540,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e67"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e67",
+        "type": "change",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "mode: baseline_changed",
+        "rules": [
+            {
+                "t": "set",
+                "p": "mode",
+                "pt": "msg",
+                "to": "baseline_changed",
+                "tot": "str"
+            }
+        ],
+        "action": "",
+        "property": "",
+        "from": "",
+        "to": "",
+        "reg": false,
+        "x": 430,
+        "y": 540,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e68"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e68",
+        "type": "api-current-state",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "steps daily goal coen",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 1,
+        "halt_if": "",
+        "halt_if_type": "num",
+        "halt_if_compare": "is",
+        "entity_id": "input_number.steps_daily_goal_coen",
+        "state_type": "num",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "baseline",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 660,
+        "y": 360,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e69"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e69",
+        "type": "api-current-state",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "steps balance coen",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 1,
+        "halt_if": "",
+        "halt_if_type": "num",
+        "halt_if_compare": "is",
+        "entity_id": "input_number.steps_balance_coen",
+        "state_type": "num",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "balance",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 870,
+        "y": 360,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e6a"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e6a",
+        "type": "function",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "calculate balance and dynamic goal",
+        "func": "// Inputs: msg.mode, msg.baseline, msg.balance, msg.actual_steps (daily only)\nconst BALANCE_LIMIT = 200000; // must match min/max of input_number.steps_balance_coen\n\nconst baseline = Number(msg.baseline);\nconst balance = Number(msg.balance);\n\nif (!Number.isFinite(baseline) || !Number.isFinite(balance)) {\n    node.warn(`Invalid input: baseline=${msg.baseline}, balance=${msg.balance}`);\n    node.status({ fill: \"red\", shape: \"ring\", text: \"invalid input\" });\n    return null;\n}\n\nlet delta = 0;\nswitch (msg.mode) {\n    case \"daily\": {\n        const actual = Number(msg.actual_steps);\n        if (!Number.isFinite(actual)) {\n            node.warn(`Invalid step count: ${msg.actual_steps}`);\n            node.status({ fill: \"red\", shape: \"ring\", text: \"invalid step count\" });\n            return null;\n        }\n        // Surplus (positive) lowers future goals, deficit (negative) raises them\n        delta = actual - baseline;\n        break;\n    }\n    case \"gym\":\n        // A gym visit counts as one full baseline day of steps\n        delta = baseline;\n        break;\n    case \"baseline_changed\":\n        // Keep the balance, only recalculate the dynamic goal\n        delta = 0;\n        break;\n    default:\n        node.warn(`Unknown mode: ${msg.mode}`);\n        return null;\n}\n\nconst newBalance = Math.round(balance + delta);\nmsg.new_balance = Math.max(-BALANCE_LIMIT, Math.min(BALANCE_LIMIT, newBalance));\n\n// Dynamic goal never drops below zero; the balance keeps the full history\nmsg.new_dynamic_goal = Math.max(0, Math.round(baseline - msg.new_balance));\n\nnode.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: `${msg.mode}: balance ${msg.new_balance}, goal ${msg.new_dynamic_goal}`\n});\nreturn msg;\n",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 1120,
+        "y": 360,
+        "wires": [
+            [
+                "5c7e1a9b3d2f4e6b",
+                "5c7e1a9b3d2f4e6c"
+            ]
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e6b",
+        "type": "api-call-service",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "set steps balance coen",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "input_number.set_value",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "input_number.steps_balance_coen"
+        ],
+        "labelId": [],
+        "data": "{\"value\":\"{{new_balance}}\"}",
+        "dataType": "json",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "input_number",
+        "service": "set_value",
+        "x": 1400,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "5c7e1a9b3d2f4e6c",
+        "type": "api-call-service",
+        "z": "0f445844ad6a25a7",
+        "g": "5c7e1a9b3d2f4e60",
+        "name": "set steps dynamic goal coen",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "input_number.set_value",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "input_number.steps_dynamic_goal_coen"
+        ],
+        "labelId": [],
+        "data": "{\"value\":\"{{new_dynamic_goal}}\"}",
+        "dataType": "json",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "input_number",
+        "service": "set_value",
+        "x": 1420,
+        "y": 380,
+        "wires": [
+            []
+        ]
     }
 ]
