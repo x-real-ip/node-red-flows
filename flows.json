@@ -2016,8 +2016,8 @@
             "562fbfde97dcdc26",
             "f506538e67cfed82"
         ],
-        "x": 28,
-        "y": 1773,
+        "x": 8,
+        "y": 1933,
         "w": 1684,
         "h": 1314
     },
@@ -5492,6 +5492,38 @@
         "h": 122
     },
     {
+        "id": "83efa2d173d9dca5",
+        "type": "group",
+        "z": "bf279eb7eda19fd7",
+        "style": {
+            "stroke": "#999999",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#a4a4a4"
+        },
+        "nodes": [
+            "ef1caaf0e51df45f",
+            "9c072e7c1116b5c5",
+            "489f51dc5f080ea1",
+            "26c54bb35b060ee0",
+            "eb27a8504ea0ba20",
+            "e188c5d43cc22d55",
+            "4634d81b11ef6062",
+            "1799c27892bbca5d",
+            "7249bcd75342e971",
+            "b4150f82144bf578",
+            "24ac19024410b5e3",
+            "5f3a9c1d7b2e4a60"
+        ],
+        "x": 14,
+        "y": 1279,
+        "w": 1102,
+        "h": 202
+    },
+    {
         "id": "ef69ec82c772cad9",
         "type": "group",
         "z": "75537afd17de5117",
@@ -5792,8 +5824,8 @@
             "b811292b8f4a055a",
             "d72ea6fb7bddcfa1"
         ],
-        "x": 54,
-        "y": 1799,
+        "x": 34,
+        "y": 1959,
         "w": 1292,
         "h": 244.5
     },
@@ -6578,8 +6610,8 @@
             "eee0baf6a957df61",
             "757cebaecd0f8b23"
         ],
-        "x": 54,
-        "y": 2059,
+        "x": 34,
+        "y": 2219,
         "w": 1112,
         "h": 282
     },
@@ -7055,8 +7087,8 @@
             "c43613425ba3c1da",
             "0b1c07b6f15ada9b"
         ],
-        "x": 54,
-        "y": 2359,
+        "x": 34,
+        "y": 2519,
         "w": 1632,
         "h": 202
     },
@@ -7082,8 +7114,8 @@
             "27f9690f59141f3c",
             "74417dbba5ac7943"
         ],
-        "x": 54,
-        "y": 2579,
+        "x": 34,
+        "y": 2739,
         "w": 1072,
         "h": 122
     },
@@ -7107,8 +7139,8 @@
             "427e7beaf1cf05cc",
             "120f47429583e78d"
         ],
-        "x": 54,
-        "y": 2719,
+        "x": 34,
+        "y": 2879,
         "w": 532,
         "h": 162
     },
@@ -7566,8 +7598,8 @@
             "a54aa7616fcafc7c",
             "98c1215a2af19eba"
         ],
-        "x": 54,
-        "y": 2899,
+        "x": 34,
+        "y": 3059,
         "w": 752,
         "h": 162
     },
@@ -7803,36 +7835,27 @@
         "h": 122
     },
     {
-        "id": "83efa2d173d9dca5",
+        "id": "59e7e070b4c6f7e6",
         "type": "group",
         "z": "bf279eb7eda19fd7",
         "style": {
-            "stroke": "#999999",
+            "stroke": "#555555",
             "stroke-opacity": "1",
             "fill": "none",
             "fill-opacity": "1",
             "label": true,
             "label-position": "nw",
-            "color": "#a4a4a4"
+            "color": "#f0f0f0"
         },
         "nodes": [
-            "ef1caaf0e51df45f",
-            "9c072e7c1116b5c5",
-            "489f51dc5f080ea1",
-            "26c54bb35b060ee0",
-            "eb27a8504ea0ba20",
-            "e188c5d43cc22d55",
-            "4634d81b11ef6062",
-            "1799c27892bbca5d",
-            "7249bcd75342e971",
-            "b4150f82144bf578",
-            "24ac19024410b5e3",
-            "5f3a9c1d7b2e4a60"
+            "9bc5ca8408199eda",
+            "6d1274c0a8423302",
+            "5c4801ca95433977"
         ],
         "x": 14,
-        "y": 1279,
-        "w": 1102,
-        "h": 202
+        "y": 1779,
+        "w": 532,
+        "h": 142
     },
     {
         "id": "5cb88a741e06d0c9",
@@ -8067,8 +8090,8 @@
         "type": "junction",
         "z": "bf279eb7eda19fd7",
         "g": "478d175d0abcb987",
-        "x": 520,
-        "y": 1920,
+        "x": 500,
+        "y": 2080,
         "wires": [
             [
                 "e7b2bb5d8bf44ab8"
@@ -8253,8 +8276,8 @@
         "type": "junction",
         "z": "bf279eb7eda19fd7",
         "g": "7f9ef23a602772d9",
-        "x": 1420,
-        "y": 2520,
+        "x": 1400,
+        "y": 2680,
         "wires": [
             [
                 "b45d3017dda90564"
@@ -28753,8 +28776,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_on",
-        "x": 1250,
-        "y": 1880,
+        "x": 1230,
+        "y": 2040,
         "wires": [
             []
         ]
@@ -28791,8 +28814,8 @@
         "for": 0,
         "forType": "num",
         "forUnits": "minutes",
-        "x": 860,
-        "y": 1940,
+        "x": 840,
+        "y": 2100,
         "wires": [
             [
                 "d72ea6fb7bddcfa1"
@@ -28832,8 +28855,8 @@
         "for": 0,
         "forType": "num",
         "forUnits": "minutes",
-        "x": 870,
-        "y": 1880,
+        "x": 850,
+        "y": 2040,
         "wires": [
             [
                 "d72ea6fb7bddcfa1"
@@ -28865,8 +28888,8 @@
         "override_payload": "msg",
         "entity_location": "data",
         "override_data": "msg",
-        "x": 440,
-        "y": 1880,
+        "x": 420,
+        "y": 2040,
         "wires": [
             [
                 "e7b2bb5d8bf44ab8"
@@ -28881,8 +28904,8 @@
         "g": "478d175d0abcb987",
         "name": "turn on front door light on when it is dark outside, sleepmode is off and a person or guest is home",
         "info": "",
-        "x": 410,
-        "y": 1840,
+        "x": 390,
+        "y": 2000,
         "wires": []
     },
     {
@@ -28894,8 +28917,8 @@
         "links": [
             "c07ca02ed810efe8"
         ],
-        "x": 325,
-        "y": 1900,
+        "x": 305,
+        "y": 2060,
         "wires": [
             [
                 "44f6e9558f9c5074"
@@ -28908,8 +28931,8 @@
         "z": "bf279eb7eda19fd7",
         "g": "478d175d0abcb987",
         "name": "",
-        "x": 210,
-        "y": 1980,
+        "x": 190,
+        "y": 2140,
         "wires": [
             [
                 "b811292b8f4a055a"
@@ -28957,8 +28980,8 @@
         "override_payload": "msg",
         "entity_location": "data",
         "override_data": "msg",
-        "x": 650,
-        "y": 1880,
+        "x": 630,
+        "y": 2040,
         "wires": [
             [
                 "29578d5983787104",
@@ -29004,8 +29027,8 @@
         "override_payload": "msg",
         "entity_location": "data",
         "override_data": "msg",
-        "x": 1070,
-        "y": 1880,
+        "x": 1050,
+        "y": 2040,
         "wires": [
             [
                 "4a81d44956bf7abe"
@@ -29110,8 +29133,8 @@
         "outputLocationType": "msg",
         "outputLocation": "light_state",
         "outputResultsCount": 1,
-        "x": 590,
-        "y": 2140,
+        "x": 570,
+        "y": 2300,
         "wires": [
             [
                 "f6cab9c55259ee58"
@@ -29138,8 +29161,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 770,
-        "y": 2140,
+        "x": 750,
+        "y": 2300,
         "wires": [
             [
                 "6b77a3da8ad09a5b"
@@ -29159,8 +29182,8 @@
         "stream": false,
         "addname": "",
         "property": "light_state",
-        "x": 930,
-        "y": 2140,
+        "x": 910,
+        "y": 2300,
         "wires": [
             [
                 "7e308533ace3b7a5"
@@ -29193,8 +29216,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_on",
-        "x": 1070,
-        "y": 2140,
+        "x": 1050,
+        "y": 2300,
         "wires": [
             []
         ]
@@ -29225,8 +29248,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_off",
-        "x": 910,
-        "y": 2300,
+        "x": 890,
+        "y": 2460,
         "wires": [
             []
         ]
@@ -29251,8 +29274,8 @@
         "from": "",
         "to": "",
         "reg": false,
-        "x": 460,
-        "y": 2240,
+        "x": 440,
+        "y": 2400,
         "wires": [
             [
                 "55e4ed93aa47ec93"
@@ -29272,8 +29295,8 @@
         "stream": false,
         "addname": "",
         "property": "light_state",
-        "x": 630,
-        "y": 2240,
+        "x": 610,
+        "y": 2400,
         "wires": [
             [
                 "bdffffaf4b1099f3"
@@ -29303,8 +29326,8 @@
         "checkall": "true",
         "repair": false,
         "outputs": 2,
-        "x": 750,
-        "y": 2240,
+        "x": 730,
+        "y": 2400,
         "wires": [
             [
                 "9adaaa7a62ce557b"
@@ -29340,8 +29363,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_on",
-        "x": 910,
-        "y": 2240,
+        "x": 890,
+        "y": 2400,
         "wires": [
             []
         ]
@@ -29355,8 +29378,8 @@
         "links": [
             "5874beb71c3c9523"
         ],
-        "x": 325,
-        "y": 2140,
+        "x": 305,
+        "y": 2300,
         "wires": [
             [
                 "757cebaecd0f8b23"
@@ -29373,8 +29396,8 @@
             "7d0fc8f40fda8ff9",
             "5a1c4daf23c47d8e"
         ],
-        "x": 325,
-        "y": 2240,
+        "x": 305,
+        "y": 2400,
         "wires": [
             [
                 "ef76f490bcd61610"
@@ -29388,8 +29411,8 @@
         "g": "e86b37532d49c64c",
         "name": "store current light state in context then turn on all lights in alarm state",
         "info": "",
-        "x": 320,
-        "y": 2100,
+        "x": 300,
+        "y": 2260,
         "wires": []
     },
     {
@@ -29399,8 +29422,8 @@
         "g": "e86b37532d49c64c",
         "name": "restore light state based on values in the context store",
         "info": "",
-        "x": 280,
-        "y": 2200,
+        "x": 260,
+        "y": 2360,
         "wires": []
     },
     {
@@ -29440,8 +29463,8 @@
         "override_payload": "msg",
         "entity_location": "data",
         "override_data": "msg",
-        "x": 430,
-        "y": 2140,
+        "x": 410,
+        "y": 2300,
         "wires": [
             [
                 "0bfac8b9012396e1"
@@ -29756,8 +29779,8 @@
         "blockInputOverrides": false,
         "domain": "light",
         "service": "turn_on",
-        "x": 880,
-        "y": 2440,
+        "x": 860,
+        "y": 2600,
         "wires": [
             [
                 "3ef95b1cdb5a2913"
@@ -29790,8 +29813,8 @@
         "blockInputOverrides": false,
         "domain": "light",
         "service": "turn_off",
-        "x": 1560,
-        "y": 2440,
+        "x": 1540,
+        "y": 2600,
         "wires": [
             []
         ]
@@ -29828,8 +29851,8 @@
         "for": 0,
         "forType": "num",
         "forUnits": "minutes",
-        "x": 450,
-        "y": 2440,
+        "x": 430,
+        "y": 2600,
         "wires": [
             [
                 "a217db3768dae47b"
@@ -29869,8 +29892,8 @@
         "for": 0,
         "forType": "num",
         "forUnits": "minutes",
-        "x": 660,
-        "y": 2440,
+        "x": 640,
+        "y": 2600,
         "wires": [
             [
                 "cce74d3ef40e87b1"
@@ -29888,8 +29911,8 @@
         "payloadtype": "num",
         "payloadval": "0",
         "name": "",
-        "x": 1080,
-        "y": 2440,
+        "x": 1060,
+        "y": 2600,
         "wires": [
             [
                 "0b1c07b6f15ada9b"
@@ -29904,8 +29927,8 @@
         "g": "7f9ef23a602772d9",
         "name": "turn on front yard light(s) for 5 minutes only when it is dark outside",
         "info": "",
-        "x": 310,
-        "y": 2400,
+        "x": 290,
+        "y": 2560,
         "wires": []
     },
     {
@@ -29915,8 +29938,8 @@
         "g": "7f9ef23a602772d9",
         "name": "turn front yard light(s) off when daylight is on",
         "info": "",
-        "x": 250,
-        "y": 2480,
+        "x": 230,
+        "y": 2640,
         "wires": []
     },
     {
@@ -29931,8 +29954,8 @@
             "df677727bba187cf",
             "e188c5d43cc22d55"
         ],
-        "x": 325,
-        "y": 2440,
+        "x": 305,
+        "y": 2600,
         "wires": [
             [
                 "9d3f7eb3988d338d"
@@ -29948,8 +29971,8 @@
         "links": [
             "31fda56ec62032b8"
         ],
-        "x": 325,
-        "y": 2520,
+        "x": 305,
+        "y": 2680,
         "wires": [
             [
                 "84b894521e1025fd"
@@ -29974,8 +29997,8 @@
         "drop": false,
         "allowrate": false,
         "outputs": 1,
-        "x": 860,
-        "y": 2660,
+        "x": 840,
+        "y": 2820,
         "wires": [
             [
                 "0953197f43a2eae3"
@@ -30008,8 +30031,8 @@
         "blockInputOverrides": false,
         "domain": "light",
         "service": "turn_on",
-        "x": 690,
-        "y": 2660,
+        "x": 670,
+        "y": 2820,
         "wires": [
             [
                 "e26af8b833a2f7c4"
@@ -30042,8 +30065,8 @@
         "blockInputOverrides": false,
         "domain": "light",
         "service": "turn_off",
-        "x": 1030,
-        "y": 2660,
+        "x": 1010,
+        "y": 2820,
         "wires": [
             []
         ]
@@ -30084,8 +30107,8 @@
         "outputLocationType": "msg",
         "outputLocation": "payload",
         "outputResultsCount": 1,
-        "x": 480,
-        "y": 2660,
+        "x": 460,
+        "y": 2820,
         "wires": [
             [
                 "2c07de935ec0ae13"
@@ -30101,8 +30124,8 @@
         "links": [
             "af72e61dcd8c596c"
         ],
-        "x": 325,
-        "y": 2660,
+        "x": 305,
+        "y": 2820,
         "wires": [
             [
                 "5b3614f6404e4b5e"
@@ -30116,8 +30139,8 @@
         "g": "b893f80d1303467b",
         "name": "turn on a random light that was off and turn it randomly off",
         "info": "",
-        "x": 290,
-        "y": 2620,
+        "x": 270,
+        "y": 2780,
         "wires": []
     },
     {
@@ -30127,8 +30150,8 @@
         "g": "562fbfde97dcdc26",
         "name": "turn off lights when sleepmode turns on or the house is unoccupied",
         "info": "",
-        "x": 320,
-        "y": 2760,
+        "x": 300,
+        "y": 2920,
         "wires": []
     },
     {
@@ -30137,8 +30160,8 @@
         "z": "bf279eb7eda19fd7",
         "g": "562fbfde97dcdc26",
         "name": "",
-        "x": 210,
-        "y": 2800,
+        "x": 190,
+        "y": 2960,
         "wires": [
             [
                 "427e7beaf1cf05cc"
@@ -30171,8 +30194,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_off",
-        "x": 430,
-        "y": 2800,
+        "x": 410,
+        "y": 2960,
         "wires": [
             []
         ]
@@ -30186,8 +30209,8 @@
         "links": [
             "e6b9ff42fde3ea4e"
         ],
-        "x": 325,
-        "y": 2840,
+        "x": 305,
+        "y": 3000,
         "wires": [
             [
                 "427e7beaf1cf05cc"
@@ -30304,8 +30327,8 @@
         "checkCurrentState": true,
         "blockInputOverrides": true,
         "outputProperties": [],
-        "x": 1300,
-        "y": 2440,
+        "x": 1280,
+        "y": 2600,
         "wires": [
             [
                 "b45d3017dda90564"
@@ -30344,8 +30367,8 @@
         "outputLocationType": "msg",
         "outputLocation": "light_state",
         "outputResultsCount": 1,
-        "x": 430,
-        "y": 3020,
+        "x": 410,
+        "y": 3180,
         "wires": [
             [
                 "4365ae12739fde52"
@@ -30365,8 +30388,8 @@
         "stream": false,
         "addname": "",
         "property": "light_state",
-        "x": 570,
-        "y": 3020,
+        "x": 550,
+        "y": 3180,
         "wires": [
             [
                 "7847b37bcfe7c46e"
@@ -30399,8 +30422,8 @@
         "blockInputOverrides": true,
         "domain": "light",
         "service": "turn_on",
-        "x": 710,
-        "y": 3020,
+        "x": 690,
+        "y": 3180,
         "wires": [
             []
         ]
@@ -30418,8 +30441,8 @@
             "3148196f1704cedc",
             "37ba4c61b076e854"
         ],
-        "x": 325,
-        "y": 3020,
+        "x": 305,
+        "y": 3180,
         "wires": [
             [
                 "42c1afdb1bc6692b"
@@ -30433,8 +30456,8 @@
         "g": "f506538e67cfed82",
         "name": "turn on all light to 100% without restore",
         "info": "",
-        "x": 230,
-        "y": 2940,
+        "x": 210,
+        "y": 3100,
         "wires": []
     },
     {
@@ -30715,6 +30738,66 @@
         "x": 1075,
         "y": 1420,
         "wires": []
+    },
+    {
+        "id": "9bc5ca8408199eda",
+        "type": "comment",
+        "z": "bf279eb7eda19fd7",
+        "g": "59e7e070b4c6f7e6",
+        "name": "turn off power socket when sleepmode is on",
+        "info": "",
+        "x": 210,
+        "y": 1820,
+        "wires": []
+    },
+    {
+        "id": "6d1274c0a8423302",
+        "type": "link in",
+        "z": "bf279eb7eda19fd7",
+        "g": "59e7e070b4c6f7e6",
+        "name": "turn off power socket when sleepmode is on",
+        "links": [
+            "e6b9ff42fde3ea4e"
+        ],
+        "x": 275,
+        "y": 1880,
+        "wires": [
+            [
+                "5c4801ca95433977"
+            ]
+        ]
+    },
+    {
+        "id": "5c4801ca95433977",
+        "type": "api-call-service",
+        "z": "bf279eb7eda19fd7",
+        "g": "59e7e070b4c6f7e6",
+        "name": "turn of power socket",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "switch.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "switch.frontyard_socket_frontyard_socket_sw_01"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "switch",
+        "service": "turn_off",
+        "x": 420,
+        "y": 1880,
+        "wires": [
+            []
+        ]
     },
     {
         "id": "f5fe73d79476a45b",
@@ -49726,7 +49809,8 @@
             "fef971c806c0156d",
             "df0d2da9dc486e6f",
             "9159f28e86fa565c",
-            "10fef539f8d15b6a"
+            "10fef539f8d15b6a",
+            "6d1274c0a8423302"
         ],
         "x": 265,
         "y": 660,
