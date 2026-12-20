@@ -2697,7 +2697,7 @@
             "30bb603d2ee43acf"
         ],
         "x": 14,
-        "y": 2799,
+        "y": 2759,
         "w": 812,
         "h": 122
     },
@@ -4722,22 +4722,19 @@
         },
         "nodes": [
             "e6674374ecfdefa0",
-            "75b84d8bf5e2faeb",
-            "7ee0608b0362347d",
-            "3905cfef0361c276",
             "dec99c0ab95cf46a",
             "1e4e8287439e54f1",
-            "daac1efc716c9aa2",
-            "9dd84bc036be6c85",
-            "c054e6f474b4191e",
             "c63b94a1bcddb5f9",
             "462935c54d978b2f",
-            "d42cee1b019d7e42"
+            "bf6a6558154c8f08",
+            "e3b8c998d0ea0a03",
+            "22892e4a59d196b0",
+            "071e0175f5260a48"
         ],
         "x": 14,
         "y": 2519,
-        "w": 892,
-        "h": 262
+        "w": 832,
+        "h": 202
     },
     {
         "id": "39d4875f9179ffa1",
@@ -5522,6 +5519,29 @@
         "y": 1279,
         "w": 1102,
         "h": 202
+    },
+    {
+        "id": "59e7e070b4c6f7e6",
+        "type": "group",
+        "z": "bf279eb7eda19fd7",
+        "style": {
+            "stroke": "#555555",
+            "stroke-opacity": "1",
+            "fill": "none",
+            "fill-opacity": "1",
+            "label": true,
+            "label-position": "nw",
+            "color": "#f0f0f0"
+        },
+        "nodes": [
+            "9bc5ca8408199eda",
+            "6d1274c0a8423302",
+            "5c4801ca95433977"
+        ],
+        "x": 14,
+        "y": 1779,
+        "w": 532,
+        "h": 142
     },
     {
         "id": "ef69ec82c772cad9",
@@ -7835,29 +7855,6 @@
         "h": 122
     },
     {
-        "id": "59e7e070b4c6f7e6",
-        "type": "group",
-        "z": "bf279eb7eda19fd7",
-        "style": {
-            "stroke": "#555555",
-            "stroke-opacity": "1",
-            "fill": "none",
-            "fill-opacity": "1",
-            "label": true,
-            "label-position": "nw",
-            "color": "#f0f0f0"
-        },
-        "nodes": [
-            "9bc5ca8408199eda",
-            "6d1274c0a8423302",
-            "5c4801ca95433977"
-        ],
-        "x": 14,
-        "y": 1779,
-        "w": 532,
-        "h": 142
-    },
-    {
         "id": "5cb88a741e06d0c9",
         "type": "junction",
         "z": "75537afd17de5117",
@@ -8824,39 +8821,6 @@
             },
             {
                 "property": "state_class",
-                "value": ""
-            }
-        ],
-        "resend": false,
-        "debugEnabled": false
-    },
-    {
-        "id": "129d3d14acdc46a3",
-        "type": "ha-entity-config",
-        "server": "4ba92433.2478cc",
-        "deviceConfig": "",
-        "name": "tv_screen",
-        "version": 6,
-        "entityType": "button",
-        "haConfig": [
-            {
-                "property": "name",
-                "value": "tv_screen"
-            },
-            {
-                "property": "icon",
-                "value": ""
-            },
-            {
-                "property": "entity_picture",
-                "value": ""
-            },
-            {
-                "property": "entity_category",
-                "value": ""
-            },
-            {
-                "property": "device_class",
                 "value": ""
             }
         ],
@@ -14242,7 +14206,7 @@
         "forType": "num",
         "forUnits": "minutes",
         "x": 420,
-        "y": 2880,
+        "y": 2840,
         "wires": [
             [
                 "485b2638b3e54f1b"
@@ -14277,7 +14241,7 @@
         "domain": "media_player",
         "service": "media_pause",
         "x": 670,
-        "y": 2880,
+        "y": 2840,
         "wires": [
             []
         ]
@@ -14292,7 +14256,7 @@
             "3bafb9626527259f"
         ],
         "x": 285,
-        "y": 2880,
+        "y": 2840,
         "wires": [
             [
                 "6a77eb9d04cca958"
@@ -14500,7 +14464,7 @@
         "name": "pause the tv universal mediaplayer",
         "info": "",
         "x": 180,
-        "y": 2840,
+        "y": 2800,
         "wires": []
     },
     {
@@ -16964,101 +16928,6 @@
         "wires": []
     },
     {
-        "id": "75b84d8bf5e2faeb",
-        "type": "api-call-service",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "tvscreen turn on",
-        "server": "4ba92433.2478cc",
-        "version": 7,
-        "debugenabled": false,
-        "action": "webostv.command",
-        "floorId": [],
-        "areaId": [],
-        "deviceId": [],
-        "entityId": [],
-        "labelId": [],
-        "data": "{\"entity_id\":\"media_player.lg_webos_smart_tv\",\"command\":\"com.webos.service.tvpower/power/turnOnScreen\"}",
-        "dataType": "json",
-        "mergeContext": "",
-        "mustacheAltTags": false,
-        "outputProperties": [],
-        "queue": "none",
-        "blockInputOverrides": false,
-        "domain": "webostv",
-        "service": "command",
-        "x": 800,
-        "y": 2620,
-        "wires": [
-            []
-        ]
-    },
-    {
-        "id": "7ee0608b0362347d",
-        "type": "api-call-service",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "current tv state",
-        "server": "4ba92433.2478cc",
-        "version": 7,
-        "debugenabled": false,
-        "action": "webostv.command",
-        "floorId": [],
-        "areaId": [],
-        "deviceId": [],
-        "entityId": [],
-        "labelId": [],
-        "data": "{\"entity_id\":\"media_player.lg_webos_smart_tv\",\"command\":\"com.webos.service.tvpower/power/getPowerState\"}",
-        "dataType": "json",
-        "mergeContext": "",
-        "mustacheAltTags": false,
-        "outputProperties": [
-            {
-                "property": "state",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "results"
-            }
-        ],
-        "queue": "none",
-        "blockInputOverrides": true,
-        "domain": "webostv",
-        "service": "command",
-        "x": 500,
-        "y": 2620,
-        "wires": [
-            [
-                "3905cfef0361c276"
-            ]
-        ]
-    },
-    {
-        "id": "3905cfef0361c276",
-        "type": "switch",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "",
-        "property": "state[\"media_player.lg_webos_smart_tv\"].state",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "eq",
-                "v": "Screen Off",
-                "vt": "str"
-            }
-        ],
-        "checkall": "true",
-        "repair": false,
-        "outputs": 1,
-        "x": 650,
-        "y": 2620,
-        "wires": [
-            [
-                "75b84d8bf5e2faeb"
-            ]
-        ]
-    },
-    {
         "id": "dec99c0ab95cf46a",
         "type": "link in",
         "z": "39f5e6336137f4b2",
@@ -17093,101 +16962,6 @@
             [
                 "462935c54d978b2f"
             ]
-        ]
-    },
-    {
-        "id": "daac1efc716c9aa2",
-        "type": "api-call-service",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "current tv state",
-        "server": "4ba92433.2478cc",
-        "version": 7,
-        "debugenabled": false,
-        "action": "webostv.command",
-        "floorId": [],
-        "areaId": [],
-        "deviceId": [],
-        "entityId": [],
-        "labelId": [],
-        "data": "{\"entity_id\":\"media_player.lg_webos_smart_tv\",\"command\":\"com.webos.service.tvpower/power/getPowerState\"}",
-        "dataType": "json",
-        "mergeContext": "",
-        "mustacheAltTags": false,
-        "outputProperties": [
-            {
-                "property": "state",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "results"
-            }
-        ],
-        "queue": "none",
-        "blockInputOverrides": true,
-        "domain": "webostv",
-        "service": "command",
-        "x": 500,
-        "y": 2680,
-        "wires": [
-            [
-                "9dd84bc036be6c85"
-            ]
-        ]
-    },
-    {
-        "id": "9dd84bc036be6c85",
-        "type": "switch",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "",
-        "property": "state[\"media_player.lg_webos_smart_tv\"].state",
-        "propertyType": "msg",
-        "rules": [
-            {
-                "t": "neq",
-                "v": "Screen Off",
-                "vt": "str"
-            }
-        ],
-        "checkall": "true",
-        "repair": false,
-        "outputs": 1,
-        "x": 650,
-        "y": 2680,
-        "wires": [
-            [
-                "c054e6f474b4191e"
-            ]
-        ]
-    },
-    {
-        "id": "c054e6f474b4191e",
-        "type": "api-call-service",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "tvscreen turn off",
-        "server": "4ba92433.2478cc",
-        "version": 7,
-        "debugenabled": false,
-        "action": "webostv.command",
-        "floorId": [],
-        "areaId": [],
-        "deviceId": [],
-        "entityId": [],
-        "labelId": [],
-        "data": "{\"entity_id\":\"media_player.lg_webos_smart_tv\",\"command\":\"com.webos.service.tvpower/power/turnOffScreen\"}",
-        "dataType": "json",
-        "mergeContext": "",
-        "mustacheAltTags": false,
-        "outputProperties": [],
-        "queue": "none",
-        "blockInputOverrides": false,
-        "domain": "webostv",
-        "service": "command",
-        "x": 800,
-        "y": 2680,
-        "wires": [
-            []
         ]
     },
     {
@@ -17231,7 +17005,7 @@
         "y": 2620,
         "wires": [
             [
-                "7ee0608b0362347d"
+                "bf6a6558154c8f08"
             ],
             []
         ]
@@ -17277,48 +17051,9 @@
         "y": 2680,
         "wires": [
             [
-                "daac1efc716c9aa2"
+                "22892e4a59d196b0"
             ],
             []
-        ]
-    },
-    {
-        "id": "d42cee1b019d7e42",
-        "type": "ha-button",
-        "z": "39f5e6336137f4b2",
-        "g": "13c66868b5eefa83",
-        "name": "tv screen toggle button",
-        "version": 0,
-        "debugenabled": false,
-        "outputs": 1,
-        "entityConfig": "129d3d14acdc46a3",
-        "outputProperties": [
-            {
-                "property": "payload",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "entityState"
-            },
-            {
-                "property": "topic",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "triggerId"
-            },
-            {
-                "property": "data",
-                "propertyType": "msg",
-                "value": "",
-                "valueType": "entity"
-            }
-        ],
-        "x": 140,
-        "y": 2740,
-        "wires": [
-            [
-                "c63b94a1bcddb5f9",
-                "462935c54d978b2f"
-            ]
         ]
     },
     {
@@ -17973,6 +17708,162 @@
             [
                 "9f89dbb35450cec3"
             ],
+            []
+        ]
+    },
+    {
+        "id": "bf6a6558154c8f08",
+        "type": "api-current-state",
+        "z": "39f5e6336137f4b2",
+        "g": "13c66868b5eefa83",
+        "name": "tv screen is not on",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "on",
+        "halt_if_type": "str",
+        "halt_if_compare": "is_not",
+        "entity_id": "switch.woonkamer_lg_webos_smart_tv_screen",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 530,
+        "y": 2620,
+        "wires": [
+            [
+                "e3b8c998d0ea0a03"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "e3b8c998d0ea0a03",
+        "type": "api-call-service",
+        "z": "39f5e6336137f4b2",
+        "g": "13c66868b5eefa83",
+        "name": "turn on tv screen",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "switch.turn_on",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "switch.woonkamer_lg_webos_smart_tv_screen"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "switch",
+        "service": "turn_on",
+        "x": 730,
+        "y": 2620,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "22892e4a59d196b0",
+        "type": "api-current-state",
+        "z": "39f5e6336137f4b2",
+        "g": "13c66868b5eefa83",
+        "name": "tv screen is on",
+        "server": "4ba92433.2478cc",
+        "version": 3,
+        "outputs": 2,
+        "halt_if": "on",
+        "halt_if_type": "str",
+        "halt_if_compare": "is",
+        "entity_id": "switch.woonkamer_lg_webos_smart_tv_screen",
+        "state_type": "str",
+        "blockInputOverrides": true,
+        "outputProperties": [
+            {
+                "property": "payload",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entityState"
+            },
+            {
+                "property": "data",
+                "propertyType": "msg",
+                "value": "",
+                "valueType": "entity"
+            }
+        ],
+        "for": "0",
+        "forType": "num",
+        "forUnits": "minutes",
+        "override_topic": false,
+        "state_location": "payload",
+        "override_payload": "msg",
+        "entity_location": "data",
+        "override_data": "msg",
+        "x": 520,
+        "y": 2680,
+        "wires": [
+            [
+                "071e0175f5260a48"
+            ],
+            []
+        ]
+    },
+    {
+        "id": "071e0175f5260a48",
+        "type": "api-call-service",
+        "z": "39f5e6336137f4b2",
+        "g": "13c66868b5eefa83",
+        "name": "turn off tv screen",
+        "server": "4ba92433.2478cc",
+        "version": 7,
+        "debugenabled": false,
+        "action": "switch.turn_off",
+        "floorId": [],
+        "areaId": [],
+        "deviceId": [],
+        "entityId": [
+            "switch.woonkamer_lg_webos_smart_tv_screen"
+        ],
+        "labelId": [],
+        "data": "",
+        "dataType": "jsonata",
+        "mergeContext": "",
+        "mustacheAltTags": false,
+        "outputProperties": [],
+        "queue": "none",
+        "blockInputOverrides": true,
+        "domain": "switch",
+        "service": "turn_off",
+        "x": 730,
+        "y": 2680,
+        "wires": [
             []
         ]
     },
